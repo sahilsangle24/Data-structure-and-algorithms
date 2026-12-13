@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+// Reverse the given number using a while loop.
 public class Reverse{
     public static void main(String[] args) {
         
